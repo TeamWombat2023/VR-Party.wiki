@@ -1,5 +1,10 @@
 Welcome to the Bil496-Bitirme-Projesi wiki!
 
+![image](https://user-images.githubusercontent.com/72672134/214369239-60c3bb1a-bb37-46aa-bdca-cf99e936b605.png)
+
+Wombats can live up to 20 years in the wild. They are also considered a vulnerable species due to habitat loss and human interference. 
+Our team name comes from a Google Sheet file belongs to one of our class. When we entered this file, there were a user named Anonymous Wombat. After we saw that we wondered what that is and named our team after this moment. 
+
 Title: Bil496 Bitirme Projesi
 
 Objective:
