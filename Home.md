@@ -1,4 +1,4 @@
-Welcome to the Bil496-Bitirme-Projesi wiki!
+Welcome to the Bil496-Bitirme-Projesi VR Party wiki!
 
 # About Us
 
